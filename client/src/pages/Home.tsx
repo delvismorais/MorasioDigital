@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
-import { Toaster } from 'sonner';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { Reveal } from '@/components/Reveal';
@@ -14,31 +13,17 @@ import {
   ArrowRight,
   Check,
   CheckCircle2,
-  Code2,
-  Cpu,
   ExternalLink,
-  Globe2,
   Linkedin,
   Mail,
   MessageCircle,
   Phone,
-  Rocket,
   ShieldCheck,
   Sparkles,
   Target,
   Users,
-  Workflow,
   Zap,
 } from 'lucide-react';
-
-const services = [
-  { icon: Code2, number: '01', title: 'Criação de Sites Profissionais', description: 'Websites modernos, responsivos e otimizados para conversão' },
-  { icon: Globe2, number: '02', title: 'Plataformas Web Personalizadas', description: 'Soluções sob medida para seus negócios digitais' },
-  { icon: Workflow, number: '03', title: 'Automação de Processos', description: 'WhatsApp, IA, formulários e workflows inteligentes' },
-  { icon: Cpu, number: '04', title: 'Integrações com Pagamentos', description: 'APIs, gateways de pagamento e sistemas integrados' },
-  { icon: Target, number: '05', title: 'Consultoria Digital', description: 'Estratégia e transformação digital para sua empresa' },
-  { icon: Rocket, number: '06', title: 'Projetos Tecnológicos', description: 'Soluções inovadoras e sob medida para desafios complexos' },
-];
 
 const values = [
   { icon: Sparkles, label: 'Inovação', description: 'Sempre buscando novas soluções' },
@@ -56,7 +41,6 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-[#f5f7fb] text-[#10152d] overflow-hidden">
-      <Toaster position="top-right" richColors />
       <Header />
 
       <main>
@@ -68,9 +52,9 @@ export default function Home() {
           <div className="container relative">
             <div className="grid items-center gap-14 lg:grid-cols-[1.02fr_.98fr] lg:gap-20">
               <Reveal className="max-w-2xl">
-                <div className="eyebrow mb-7"><span className="eyebrow-dot" /> Tecnologia Premium <span className="eyebrow-line" /></div>
-                <h1 className="display-title">Tecnologia que <span>conecta</span> soluções.</h1>
-                <p className="mt-7 max-w-xl text-lg leading-8 text-slate-600 md:text-xl">Soluções digitais premium, plataformas online inovadoras e serviços inteligentes em um único ecossistema transformador.</p>
+                <div className="eyebrow mb-7"><span className="eyebrow-dot" /> MORÁSIO DIGITAL · ANGOLA <span className="eyebrow-line" /></div>
+                <h1 className="display-title">Desenvolvimento digital em <span>Angola.</span></h1>
+                <p className="mt-7 max-w-xl text-lg leading-8 text-slate-600 md:text-xl">Criamos websites profissionais, plataformas web, lojas online e automações para empresas e pessoas em Angola, com foco em Luanda.</p>
                 <div className="mt-9 flex flex-col gap-3 sm:flex-row">
                   <Button className="btn-primary h-14 rounded-full px-7" onClick={() => openExternal('https://recargas.morasio.online')}>Recargas de Jogos <ArrowRight className="ml-2 h-4 w-4" /></Button>
                   <Button variant="outline" className="btn-outline h-14 rounded-full px-7" onClick={() => openExternal('https://loja.morasio.online')}>Cursos Online <ExternalLink className="ml-2 h-4 w-4" /></Button>
@@ -102,24 +86,7 @@ export default function Home() {
 
         {/* 2. ABOUT */}
         <section id="about" className="section-pad bg-white">
-          <div className="container"><div className="grid gap-14 lg:grid-cols-[.7fr_1.3fr] lg:gap-24"><Reveal><p className="section-kicker">01 / SOBRE A EMPRESA</p><h2 className="section-title mt-4">Tecnologia com<br /><span>propósito real.</span></h2><a href="#contact" className="inline-flex items-center gap-2 pt-8 text-sm font-bold text-[#10152d] underline decoration-cyan-400 decoration-2 underline-offset-8">Fale com a nossa equipa <ArrowRight className="h-4 w-4" /></a></Reveal><Reveal className="space-y-6 text-lg leading-8 text-slate-600"><p>A <strong className="text-[#10152d]">Morário Digital</strong> é uma empresa focada em inovação digital, criação de plataformas online, venda de produtos diversos, automações, serviços tecnológicos e soluções práticas para pessoas, itens gamers e negócios gerais.</p><p>Somos a empresa mãe de vários projetos digitais, centralizando soluções de tecnologia que conectam pessoas, negócios e oportunidades. Com atuação em Angola e visão internacional, trabalhamos para posicionar-nos como referência em soluções digitais.</p><p>Nosso compromisso é com a <strong className="text-cyan-600">inovação contínua</strong>, <strong className="text-violet-600">qualidade</strong> em cada projeto e <strong className="text-pink-600">confiança</strong> nas relações com clientes e parceiros.</p></Reveal></div></div>
-        </section>
-
-        {/* 3. SERVICES (overview grid) */}
-        <section id="services" className="section-pad bg-[#10152d] text-white">
-          <div className="container">
-            <Reveal className="section-heading max-w-3xl">
-              <p className="section-kicker section-kicker-light">03 / SERVIÇOS DIGITAIS</p>
-              <h2 className="section-title section-title-light mt-4">Construímos o que<br /><span>vem a seguir.</span></h2>
-              <p className="section-lead section-lead-light">Soluções completas para transformação digital.</p>
-            </Reveal>
-            <div className="mt-14 grid gap-px overflow-hidden rounded-3xl border border-white/10 bg-white/10 md:grid-cols-2 lg:grid-cols-3">
-              {services.map((service) => {
-                const Icon = service.icon;
-                return <article key={service.number} className="service-card"><div className="flex items-start justify-between"><span className="service-number">{service.number}</span><Icon className="h-6 w-6 text-cyan-300" /></div><h3>{service.title}</h3><p>{service.description}</p><ArrowUpRightIcon /></article>;
-              })}
-            </div>
-          </div>
+          <div className="container"><div className="grid gap-14 lg:grid-cols-[.7fr_1.3fr] lg:gap-24"><Reveal><p className="section-kicker">01 / SOBRE A EMPRESA</p><h2 className="section-title mt-4">Tecnologia com<br /><span>propósito real.</span></h2><a href="#contact" className="inline-flex items-center gap-2 pt-8 text-sm font-bold text-[#10152d] underline decoration-cyan-400 decoration-2 underline-offset-8">Fale com a nossa equipa <ArrowRight className="h-4 w-4" /></a></Reveal><Reveal className="space-y-6 text-lg leading-8 text-slate-600"><p>A <strong className="text-[#10152d]">Morásio Digital</strong> é uma empresa angolana de tecnologia dedicada ao desenvolvimento de websites, plataformas web, comércio eletrónico, automação e prestação de serviços digitais.</p><p>Com atuação principal em Luanda e foco no mercado angolano, desenvolvemos produtos próprios e soluções para outras empresas. O nosso ecossistema reúne projetos de comércio digital, comunicação, gestão e mobilidade urbana.</p><p>Trabalhamos com <strong className="text-cyan-600">inovação prática</strong>, <strong className="text-violet-600">qualidade</strong> técnica e <strong className="text-pink-600">transparência</strong>, procurando entregar soluções úteis, seguras e sustentáveis.</p></Reveal></div></div>
         </section>
 
         {/* 4. SOLUTIONS */}
@@ -144,7 +111,7 @@ export default function Home() {
 
         {/* LEADERSHIP / CEO */}
         <section className="section-pad bg-white">
-          <div className="container"><div className="leader-card"><Reveal><p className="section-kicker section-kicker-light">05 / LIDERANÇA</p><h2 className="section-title section-title-light mt-4">Pessoas por trás<br />da <span>visão.</span></h2></Reveal><Reveal className="leader-profile"><div className="leader-avatar"><img src="https://delvisfolio-ka5a62ww.manus.space/favicon.png" alt="Delvis de Morais" /></div><div><p className="text-sm font-bold uppercase tracking-[.18em] text-cyan-300">CEO & Fundador</p><h3>Delvis de Morais</h3><p>Empreendedor digital apaixonado por inovação e transformação tecnológica. Fundador da Morário Digital, dedicado a criar soluções que conectam pessoas e negócios através da tecnologia.</p><a href="https://www.linkedin.com/in/delvisdemorais/" target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 font-bold text-white underline decoration-cyan-300 underline-offset-8">Ver LinkedIn <Linkedin className="h-4 w-4" /></a></div></Reveal></div></div>
+          <div className="container"><div className="leader-card"><Reveal><p className="section-kicker section-kicker-light">05 / LIDERANÇA</p><h2 className="section-title section-title-light mt-4">Pessoas por trás<br />da <span>visão.</span></h2></Reveal><Reveal className="leader-profile"><div className="leader-avatar"><img src="https://delvisfolio-ka5a62ww.manus.space/favicon.png" alt="Delvis de Morais" /></div><div><p className="text-sm font-bold uppercase tracking-[.18em] text-cyan-300">CEO & Fundador</p><h3>Delvis de Morais</h3><p>Empreendedor digital apaixonado por inovação e transformação tecnológica. Fundador da Morásio Digital, dedicado a criar soluções que conectam pessoas e negócios através da tecnologia.</p><a href="https://www.linkedin.com/in/delvisdemorais/" target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 font-bold text-white underline decoration-cyan-300 underline-offset-8">Ver LinkedIn <Linkedin className="h-4 w-4" /></a></div></Reveal></div></div>
         </section>
 
         {/* 10. CONTACT */}
@@ -157,4 +124,3 @@ export default function Home() {
   );
 }
 
-function ArrowUpRightIcon() { return <ArrowDownRight className="service-arrow" />; }
