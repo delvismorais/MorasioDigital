@@ -1,5 +1,5 @@
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "@/components/ui/card";
-import { ArrowRight, CheckCircle2, Mail, MessageCircle, Phone, Users, Zap } from "lucide-react";
+import { Mail, MessageCircle, Phone, Users } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
 import { ContactForm } from "@/components/ContactForm";
 
