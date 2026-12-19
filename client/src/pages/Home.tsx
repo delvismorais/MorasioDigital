@@ -57,7 +57,7 @@ export default function Home() {
                 <p className="mt-7 max-w-xl text-lg leading-8 text-slate-600 md:text-xl">Criamos websites profissionais, plataformas web, lojas online e automações para empresas e pessoas em Angola, com foco em Luanda.</p>
                 <div className="mt-9 flex flex-col gap-3 sm:flex-row">
                   <Button className="btn-primary h-14 rounded-full px-7" onClick={() => openExternal('https://recargas.morasio.online')}>Recargas de Jogos <ArrowRight className="ml-2 h-4 w-4" /></Button>
-                  <Button variant="outline" className="btn-outline h-14 rounded-full px-7" onClick={() => openExternal('https://loja.morasio.online')}>Cursos Online <ExternalLink className="ml-2 h-4 w-4" /></Button>
+                  <Button variant="outline" className="btn-outline h-14 rounded-full px-7" onClick={() => document.querySelector('#ecosystem')?.scrollIntoView({ behavior: 'smooth' })}>Explorar plataformas <ExternalLink className="ml-2 h-4 w-4" /></Button>
                 </div>
                 <div className="mt-10 flex flex-wrap items-center gap-x-7 gap-y-3 text-sm font-semibold text-slate-500">
                   <span className="flex items-center gap-2"><Check className="h-4 w-4 text-cyan-500" /> Rápido e seguro</span>
