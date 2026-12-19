@@ -13,7 +13,6 @@ import {
   ArrowRight,
   Check,
   CheckCircle2,
-  ExternalLink,
   Linkedin,
   Mail,
   MessageCircle,
