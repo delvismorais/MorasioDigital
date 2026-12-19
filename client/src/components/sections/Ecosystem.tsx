@@ -3,12 +3,17 @@ import { ExternalLink, Zap, Globe, Link, Smartphone, CreditCard, Users } from "l
 import { Badge } from "@/components/ui/badge";
 import { Reveal } from "@/components/Reveal";
 
+interface DemoLink {
+  label: string;
+  url: string;
+}
+
 interface EcosystemProduct {
   id: string;
   name: string;
   description: string;
-  subdomain: string;
   status: "online" | "development" | "planning";
+  demoLinks: DemoLink[];
   icon: ComponentType<{ className?: string }>;
 }
 
@@ -17,48 +22,61 @@ const ecosystemProducts: EcosystemProduct[] = [
     id: "md-recargas",
     name: "MD RECARGAS",
     description: "Plataforma de venda de recargas de jogos e produtos digitais, com foco no mercado angolano.",
-    subdomain: "recargas.morasio.online",
     status: "online",
+    demoLinks: [
+      { label: "Abrir plataforma", url: "https://recargas.morasio.online" },
+    ],
     icon: Zap,
   },
   {
     id: "morasio-shop",
     name: "MORÁSIO SHOP",
-    description: "Iniciativa de comércio e formação digital, com produtos e conteúdos online.",
-    subdomain: "loja.morasio.online",
+    description: "Plataforma de formação e comércio digital, com cursos online e conteúdos de aprendizagem.",
     status: "development",
+    demoLinks: [
+      { label: "Ver demonstração", url: "https://cursos.morasio.shop" },
+    ],
     icon: Globe,
   },
   {
     id: "morasio-connect",
     name: "MORASIO CONNECT",
-    description: "Projeto de comunicação digital com foco em SMS, APIs e integrações para empresas e programadores.",
-    subdomain: "connect.morasio.online",
+    description: "Soluções de comunicação digital com foco em SMS, APIs e integrações para empresas e programadores.",
     status: "development",
+    demoLinks: [
+      { label: "Demo Connect", url: "https://connect.morasio.online" },
+      { label: "Demo SMS", url: "https://sms.morasio.online" },
+    ],
     icon: Link,
   },
   {
     id: "morasio-one",
     name: "MORASIO ONE",
     description: "Soluções para lojas online, gestão de encomendas, subscrições e automação de pequenos negócios.",
-    subdomain: "one.morasio.online",
     status: "development",
+    demoLinks: [
+      { label: "Ver demonstração", url: "https://one.morasio.online" },
+    ],
     icon: Users,
   },
   {
     id: "andaqui",
     name: "AndAqui",
     description: "Projeto de mobilidade urbana para descobrir locais e trajetos de táxis e candongueiros em Luanda.",
-    subdomain: "andaqui.morasio.online",
     status: "development",
+    demoLinks: [
+      { label: "Ver demonstração", url: "https://app.morasio.online" },
+    ],
     icon: Smartphone,
   },
   {
     id: "moraispay",
     name: "MORAISPAY",
-    description: "Conceito de plataforma para operações e gestão de saldos digitais, com o Kwanza (AOA) como moeda principal.",
-    subdomain: "pay.morasio.online",
+    description: "Plataforma em planeamento para operações e gestão de saldos digitais, com o Kwanza (AOA) como moeda principal.",
     status: "planning",
+    demoLinks: [
+      { label: "Ver demonstração", url: "https://pay.morasio.online" },
+    ],
     icon: CreditCard,
   },
 ];
@@ -93,7 +111,7 @@ export function EcosystemSection() {
           <p className="section-kicker">02 / ECOSSISTEMA DIGITAL</p>
           <h2 className="section-title mt-4">Um ecossistema.<br /><span>Várias soluções digitais.</span></h2>
           <p className="section-lead">
-            Conheça as plataformas e iniciativas da Morásio Digital, com o estado de disponibilidade de cada projeto indicado de forma transparente.
+            Explore as plataformas da Morásio Digital. Cada projeto apresenta o seu estado atual e uma demonstração para conhecer a experiência, mesmo quando ainda está em desenvolvimento.
           </p>
         </Reveal>
 
@@ -113,26 +131,26 @@ export function EcosystemSection() {
                 </div>
               </div>
 
-              <div className="mt-5 flex min-h-7 items-center gap-3">
+              <div className="mt-5 flex flex-wrap items-center gap-2">
                 <Badge variant="secondary" className={`${getStatusColor(product.status)} text-xs font-medium`}>
                   {getStatusLabel(product.status)}
                 </Badge>
-                {product.status === "online" ? (
-                  <>
-                    <ExternalLink aria-hidden="true" className="h-4 w-4 text-slate-400" />
-                    <a
-                      href={`https://${product.subdomain}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={`Abrir ${product.name}`}
-                      className="text-sm text-primary hover:underline font-medium"
-                    >
-                      Aceder à plataforma
-                    </a>
-                  </>
-                ) : (
-                  <span className="text-xs text-slate-500">Endereço de acesso ainda não publicado</span>
-                )}
+              </div>
+
+              <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+                {product.demoLinks.map((demo) => (
+                  <a
+                    key={demo.url}
+                    href={demo.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${demo.label} de ${product.name} (abre num novo separador)`}
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#263b7a] underline decoration-cyan-400 decoration-2 underline-offset-4 hover:text-[#087e9b]"
+                  >
+                    {demo.label}
+                    <ExternalLink aria-hidden="true" className="h-3.5 w-3.5" />
+                  </a>
+                ))}
               </div>
             </article>
           ))}
