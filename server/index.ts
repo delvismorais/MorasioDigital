@@ -78,7 +78,7 @@ async function startServer() {
     const subject = readText(req.body?.subject, 100);
     const message = readText(req.body?.message, 5000);
 
-    if ([name, email, phone, subject, message].some((value) => value === null)) {
+    if (name === null || email === null || phone === null || subject === null || message === null) {
       return res.status(400).json({ error: "Verifique os campos e os respetivos limites de caracteres." });
     }
 
