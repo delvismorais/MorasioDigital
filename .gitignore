@@ -102,3 +102,52 @@ temp/
 # OS
 .DS_Store
 Thumbs.db
+
+# Dependencies
+node_modules/
+
+# Build
+dist/
+build/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Private keys
+*.pem
+*.key
+
+# Local files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+node_modules.corrupted/
+
+# Build
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Private keys
+*.pem
+*.key
+
+# Local files
+.DS_Store
+Thumbs.db
