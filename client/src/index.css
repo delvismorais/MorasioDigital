@@ -287,3 +287,12 @@ button:focus-visible, a:focus-visible { outline: 3px solid rgba(0,201,217,.55); 
     min-height: 5.25rem;
   }
 }
+
+/* Mobile navigation links after switching to crawlable anchors. */
+.mobile-nav a {
+  display: block;
+  padding: 0.85rem 0;
+  color: var(--md-ink);
+  font-weight: 700;
+  text-decoration: none;
+}
