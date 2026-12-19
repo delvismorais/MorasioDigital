@@ -102,7 +102,7 @@ export function SolutionsSection() {
                   <span className="service-number text-xs font-semibold text-[#00d9ff] uppercase tracking-wider">
                     {solution.category}
                   </span>
-                  <Icon className="h-5 w-5 text-[#00d9ff]" aria-hidden="true" />
+                  <Icon className="h-5 w-5 text-[#00d9ff]" />
                 </div>
                 <h3 className="mt-8 font-semibold text-white">{solution.title}</h3>
                 <p className="mt-2 text-sm text-white/70">{solution.description}</p>
