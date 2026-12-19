@@ -1,3 +1,4 @@
+import type { ComponentType } from "react";
 import { ExternalLink, Zap, Globe, Link, Smartphone, CreditCard, Users } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Reveal } from "@/components/Reveal";
@@ -8,7 +9,7 @@ interface EcosystemProduct {
   description: string;
   subdomain: string;
   status: "online" | "development" | "planning";
-  icon: React.ComponentType<{ className?: string }>;
+  icon: ComponentType<{ className?: string }>;
 }
 
 const ecosystemProducts: EcosystemProduct[] = [
