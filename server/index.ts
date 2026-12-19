@@ -183,8 +183,15 @@ async function startServer() {
     }
   });
 
-  app.get("*", (_req, res) => {
-    res.sendFile(path.join(staticPath, "index.html"));
+  app.get("*", (req, res) => {
+    const indexPath = path.join(staticPath, "index.html");
+
+    if (req.path === "/") {
+      return res.sendFile(indexPath);
+    }
+
+    // Keep the SPA NotFound screen, but return a real HTTP 404 for unknown URLs.
+    return res.status(404).sendFile(indexPath);
   });
 
   const port = process.env.PORT || 3000;
