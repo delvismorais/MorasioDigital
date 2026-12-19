@@ -1,3 +1,4 @@
+import type { ComponentType } from "react";
 import { Zap, Globe, Target, Shield, Clock, TrendingUp, Palette } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
 
@@ -7,7 +8,7 @@ interface SolutionCard {
   description: string;
   outcome: string;
   category: string;
-  icon: React.ComponentType<{ className?: string }>;
+  icon: ComponentType<{ className?: string }>;
 }
 
 const solutions: SolutionCard[] = [
