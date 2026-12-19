@@ -34,16 +34,16 @@ O website apresenta a empresa, o seu ecossistema, serviços, valores, processo d
 
 As soluções abaixo pertencem ao ecossistema Morásio Digital. O estado indicado distingue produtos operacionais de iniciativas em desenvolvimento ou conceptuais.
 
-| Plataforma | Descrição | Estado / acesso |
-|---|---|---|
-| **MD Recargas** | Plataforma de venda de recargas de jogos e produtos digitais, com foco no mercado angolano e suporte ao cliente. | Plataforma em operação e evolução: [recargas.morasio.online](https://recargas.morasio.online) |
-| **Morásio Shop / Cursos** | Área de comércio e formação digital, com cursos online e conteúdos de aprendizagem. | Acesso previsto no website: [loja.morasio.online](https://loja.morasio.online). Confirmar disponibilidade antes de divulgar campanhas. |
-| **MORASIO CONNECT** | Iniciativa de serviços de comunicação digital, com foco em SMS, APIs e possíveis integrações USSD para empresas e programadores. | Em desenvolvimento / integração. |
-| **MORASIO ONE** | Conceito de soluções digitais para pequenos negócios e empresas: lojas online, gestão de encomendas, subscrições e automação. | Em desenvolvimento. |
-| **MORAISPAY** | Conceito de plataforma para operações e gestão de saldos/moedas digitais, tendo o Kwanza (AOA) como moeda principal. | Conceptual / em planeamento. |
-| **AndAqui** | Projeto de mobilidade urbana para facilitar a descoberta de locais e trajetos de táxis e candongueiros em Luanda. Prevê informação comunitária e validação de rotas. | Protótipo / em desenvolvimento, com dados demonstrativos claramente identificados. |
+| Plataforma | Descrição | Estado | Demonstração |
+|---|---|---|---|
+| **MD Recargas** | Venda de recargas de jogos e produtos digitais para o mercado angolano. | Disponível e em evolução | [Abrir plataforma](https://recargas.morasio.online) |
+| **Morásio Shop / Cursos** | Formação digital, cursos online e conteúdos de aprendizagem. | Em desenvolvimento | [Ver demonstração](https://cursos.morasio.shop) |
+| **MORASIO CONNECT** | Comunicação digital, SMS, APIs e integrações para empresas e programadores. | Em desenvolvimento | [Demo Connect](https://connect.morasio.online) · [Demo SMS](https://sms.morasio.online) |
+| **MORASIO ONE** | Lojas online, gestão de encomendas, subscrições e automação de pequenos negócios. | Em desenvolvimento | [Ver demonstração](https://one.morasio.online) |
+| **MORAISPAY** | Plataforma para operações e gestão de saldos digitais, com o Kwanza (AOA) como moeda principal. | Em planeamento | [Ver demonstração](https://pay.morasio.online) |
+| **AndAqui** | Mobilidade urbana em Luanda, com descoberta de locais e trajetos de táxis e candongueiros. | Protótipo / em desenvolvimento | [Ver demonstração](https://app.morasio.online) |
 
-> **Nota sobre disponibilidade:** a presença de um projeto nesta lista não significa que todas as suas funcionalidades estejam publicamente disponíveis. Estados, integrações, preços, rotas e serviços devem ser confirmados nos respetivos canais antes de serem anunciados como ativos.
+> **Nota sobre as demonstrações:** os links acima permitem visitar a página de demonstração de cada plataforma. Uma demonstração não significa que o produto esteja concluído, que todas as funções estejam ativas ou que esteja disponível para operações reais. Nos projetos em desenvolvimento ou planeamento, os dados e funcionalidades podem ser ilustrativos.
 
 ## Serviços tecnológicos
 
@@ -237,7 +237,12 @@ Fluxo recomendado:
 | Website institucional | https://morasio.online |
 | Repositório oficial | https://github.com/delvismorais/MorasioDigital |
 | MD Recargas | https://recargas.morasio.online |
-| Morásio Shop | https://loja.morasio.online |
+| Morásio Shop / Cursos | https://cursos.morasio.shop |
+| MORASIO CONNECT | https://connect.morasio.online |
+| Demonstração SMS | https://sms.morasio.online |
+| MORASIO ONE | https://one.morasio.online |
+| AndAqui | https://app.morasio.online |
+| MORAISPAY | https://pay.morasio.online |
 | WhatsApp | https://wa.me/244973929712 |
 | LinkedIn do fundador | https://www.linkedin.com/in/delvisdemorais/ |
 | E-mail | mailto:morasiodigital@gmail.com |
